@@ -1,0 +1,209 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+
+    background: #f1f5f9;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width: 260px;
+    height: 100vh;
+
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    background: linear-gradient(180deg, #134e4a, #2EA3D1);
+
+    padding-top: 25px;
+
+    box-shadow: 4px 0px 15px rgba(0,0,0,0.2);
+
+    z-index: 1000;
+}
+
+/* LOGO */
+.logo{
+    color: white;
+
+    font-size: 23px;
+    font-weight: bold;
+
+    padding-left: 30px;
+    margin-bottom: 40px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo i{
+    color: #2dd4bf;
+}
+
+/* MENU */
+.menu{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li{
+    margin: 8px 0;
+}
+
+/* LINKS */
+.menu li a{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: #dbeafe;
+    text-decoration: none;
+
+    padding: 15px 25px;
+
+    font-size: 17px;
+    font-weight: 500;
+
+    transition: 0.3s;
+
+    border-left: 4px solid transparent;
+}
+
+/* HOVER */
+.menu li a:hover{
+    background: rgba(255,255,255,0.08);
+
+    border-left: 4px solid #2dd4bf;
+
+    color: white;
+
+    padding-left: 30px;
+}
+
+/* ICONOS */
+.menu li a i{
+    width: 20px;
+    text-align: center;
+
+    color: #5eead4;
+}
+
+/* CONTENIDO */
+.main-content{
+    margin-left: 260px;
+    min-height: 100vh;
+
+    background: #f1f5f9;
+}
+
+/* TOPBAR */
+.topbar{
+    height: 80px;
+
+    background: #C1F5EF;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 35px;
+
+    box-shadow: 0px 2px 12px rgba(0,0,0,0.08);
+}
+
+/* TITULO */
+.panel-title{
+    font-size: 28px;
+    font-weight: bold;
+
+    color: #0f172a;
+}
+
+/* ADMIN BOX */
+.admin-box{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    background: #ecfeff;
+
+    padding: 10px 18px;
+
+    border-radius: 15px;
+}
+
+.admin-box i{
+    font-size: 38px;
+    color: #0f766e;
+}
+
+.admin-box strong{
+    color: #0f172a;
+    font-size: 15px;
+}
+
+.admin-box p{
+    margin: 0;
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* CONTENIDO */
+.content{
+    padding: 35px;
+}
+
+/* TITULOS */
+.titulo{
+    font-size: 40px;
+    font-weight: bold;
+
+    color: #134e4a;
+
+    margin-bottom: 25px;
+}
+
+/* CARDS */
+.card{
+    border: none;
+    border-radius: 20px;
+
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.08);
+}
+
+/* TABLAS */
+.table{
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.table thead{
+    background: #0f766e;
+    color: white;
+}
+
+.table tbody tr:hover{
+    background: #ecfeff;
+    transition: 0.3s;
+}
+
+/* BOTONES */
+.btn-info{
+    background: #06b6d4;
+    border: none;
+}
+
+.btn-warning{
+    background: #f59e0b;
+    border: none;
+    color: white;
+}
+
+.btn-danger{
+    background: #ef4444;
+    border: none;
+}
